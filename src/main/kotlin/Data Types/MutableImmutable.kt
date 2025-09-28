@@ -1,3 +1,5 @@
+// MUTABLE VS IMMUTABLE VARIABLES
+
 fun main() {
     // val myFirstVar = true
     var myFirstVar = true
