@@ -14,6 +14,7 @@ fun main() {
 }
 
 /* 
+NOTES
 Kotlin favours immutability by default" 
 
 - val: Immutable (read-only). Once assigned, its value cannot be changed. Example: val x = 5
